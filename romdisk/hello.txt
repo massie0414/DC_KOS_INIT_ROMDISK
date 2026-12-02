@@ -1,0 +1,2 @@
+Hello from the romdisk!
+This file was embedded in the ELF via KOS_INIT_ROMDISK.
